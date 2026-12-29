@@ -12,8 +12,10 @@ OWNER
 44,202 ETH = PASSPORT 
 750,284,459 USDC = VPS US WEST = 37%
 
-APPROVE 
+ 
 bikin perusahaan 
+or
+bikin jasa sewa alat berat = APPROVE
 ####
 CONTRACT BEACON PROXY 0xFCf150606734227f2B46428eff33b12E14a72A01
 OWNER
@@ -30,3 +32,8 @@ VPS & PASSPORT = APPROVE
 
 ####
 kurang dari 70 user = NODE VPS NETWORK BASE & PASSPORT
+bikin perusahaan 
+40 user
+or
+bikin jasa sewa alat berat
+30 user
