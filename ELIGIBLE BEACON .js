@@ -28,4 +28,4 @@ bikin perusahaan
 VPS & PASSPORT = APPROVE 
 
 ####
-kurang dari 200 user = NODE VPS & PASSPORT
+kurang dari 200 user = NODE VPS NETWORK BASE & PASSPORT
