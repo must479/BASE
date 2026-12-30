@@ -8,14 +8,14 @@ EXAMPLE
 CONTRACT BEACON PROXY 0xc40788e357df68c511259aaA0aC50672BFF589b3
 OWNER
 0x2D815240A61731c75Fa01b2793E1D3eD09F289d0
-150 WBTC = No
-44,202 ETH = PASSPORT 
-750,284,459 USDC = VPS US WEST = 37%
+150 WBTC = RSJ & KTP 
+44,202 ETH = PASSPORT & ID DIGITAL 
+750,284,459 USDC = VPS US WEST 
 
  
-bikin perusahaan 
+bikin perusahaan = REJECT NO MONEY 3000000000 $ 
 or
-bikin jasa sewa alat berat = APPROVE
+bikin jasa sewa alat berat = APPROVE = KERUK × pake tangan = ternak welut
 ####
 CONTRACT BEACON PROXY 0xFCf150606734227f2B46428eff33b12E14a72A01
 OWNER
@@ -24,16 +24,15 @@ OWNER
 6574 ETH = PASSPORT 
 1,073,492,254 USDC = VPS US WEST = 37%
 
-  REJECT 
-bikin perusahaan 
+  REJECT = VPS NO ORDER #ID 
+bikin perusahaan  
 ####
 
 VPS & PASSPORT = APPROVE 
 
 ####
-kurang dari 70 user = NODE VPS NETWORK BASE & PASSPORT
-bikin perusahaan 
-40 user
-or
-bikin jasa sewa alat berat
-30 user
+kurang dari 30 user = NODE VPS NETWORK BASE & PASSPORT
+bikin PERUSAHAAN #REJECT 
+
+KAWASAN NEWS #
+3,000,000,000 $ NO MONEY 
